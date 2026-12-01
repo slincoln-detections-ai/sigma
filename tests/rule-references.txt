@@ -3586,3 +3586,14 @@ https://github.com/pr0xylife/Pikabot/blob/7f7723a74ca325ec54c6e61e076acce9a4b205
 https://www.welivesecurity.com/2019/04/09/oceanlotus-macos-malware-update/
 https://peterjson.medium.com/reproducing-the-proxyshell-pwn2own-exploit-49743a4ea9a1
 https://petrusviet.medium.com/dancing-on-the-architecture-of-vmware-workspace-one-access-eng-ad592ae1b6dd
+https://malware.guide/browser-hijacker/remove-onelaunch-virus/
+https://securityscorecard.com/research/deep-dive-into-alphv-blackcat-ransomware
+https://docs.github.com/en/enterprise-cloud@latest/code-security/secret-scanning/push-protection-for-repositories-and-organizations
+https://www.tarasco.org/security/pwdump_7/
+https://unit42.paloaltonetworks.com/unsigned-dlls/?web_view=true
+https://github.com/gentilkiwi/mimikatz
+https://blog.router-switch.com/2013/11/show-running-config/
+https://github.com/antonioCoco/RoguePotato
+https://www.assetnote.io/resources/research/citrix-bleed-leaking-session-tokens-with-cve-2023-4966
+http://www.hexacorn.com/blog/2018/08/16/squirrel-as-a-lolbin/
+https://www.lifars.com/wp-content/uploads/2022/01/GriefRansomware_Whitepaper-2.pdf
